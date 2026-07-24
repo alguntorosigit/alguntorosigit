@@ -5,5 +5,5 @@ Passionate about clean code, distributed systems, and AI-assisted development.
 
 🛠️ **Tech Stack:**
 - **Languages & Frameworks:** Java (17/21), Spring Boot, Vue.js
-- **Databases & Caching:** PostgreSQL, Redis, MySQL
+- **Databases & Caching:** PostgreSQL, Redis, MySQL, Oracle
 - **DevOps & Architecture:** Docker, Microservices, REST APIs, Message Queues
